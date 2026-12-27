@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Pizza Trevia Mark">
+  <circle cx="64" cy="64" r="60" fill="#232321"/>
+  <circle cx="64" cy="64" r="54" fill="none" stroke="#C4833F" stroke-width="1.2" opacity="0.7"/>
+  <!-- Left botanical arc -->
+  <path d="M52 104 C28 96, 16 74, 20 48 C23 32, 34 22, 46 18" fill="none" stroke="#EFE6D8" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M40 96 C30 98, 24 102, 22 105 C30 105, 36 101, 40 96 Z" fill="#6F8A70"/>
+  <path d="M26 78 C17 75, 13 78, 11 82 C18 84, 23 82, 26 78 Z" fill="#5C7A67"/>
+  <path d="M20 56 C13 49, 12 44, 10 42 C11 50, 15 56, 20 56 Z" fill="#6F8A70"/>
+  <path d="M26 36 C24 27, 26 22, 25 18 C22 25, 22 32, 26 36 Z" fill="#5C7A67"/>
+  <!-- Right botanical arc -->
+  <g transform="translate(128,0) scale(-1,1)">
+    <path d="M52 104 C28 96, 16 74, 20 48 C23 32, 34 22, 46 18" fill="none" stroke="#EFE6D8" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M40 96 C30 98, 24 102, 22 105 C30 105, 36 101, 40 96 Z" fill="#6F8A70"/>
+    <path d="M26 78 C17 75, 13 78, 11 82 C18 84, 23 82, 26 78 Z" fill="#5C7A67"/>
+    <path d="M20 56 C13 49, 12 44, 10 42 C11 50, 15 56, 20 56 Z" fill="#6F8A70"/>
+    <path d="M26 36 C24 27, 26 22, 25 18 C22 25, 22 32, 26 36 Z" fill="#5C7A67"/>
+  </g>
+  <!-- Center sourdough slice -->
+  <g transform="translate(64, 58) rotate(-14)">
+    <path d="M-26 -18 C-9 -27, 12 -25, 28 -17 C31 -15, 31 -9, 27 -7 C12 -13, -8 -14, -24 -8 C-28 -7, -30 -14, -26 -18 Z" fill="#C4833F" stroke="#FAF6F0" stroke-width="1"/>
+    <path d="M-24 -8 C-8 -14, 12 -13, 27 -7 L4 30 C2 33, -2 33, -4 30 Z" fill="#C8442B"/>
+    <path d="M-18 -5 C-6 -10, 9 -9, 21 -4 L12 12 C14 16, 12 19, 10 18 L2 25 C0 27, -2 27, -3 25 L-8 16 C-11 19, -13 18, -13 15 L-12 9 Z" fill="#FAF0DC"/>
+    <circle cx="-6" cy="2" r="5.6" fill="#C8442B"/>
+    <circle cx="8" cy="4" r="4.8" fill="#C8442B"/>
+    <path d="M-2 -6 C3 -10, 8 -8, 9 -3 C4 0, 0 -2, -2 -6 Z" fill="#5C7A67"/>
+  </g>
+  <!-- Bottom basil pair -->
+  <path d="M62 104 C54 101, 48 94, 46 86 C56 87, 62 94, 62 104 Z" fill="#6F8A70"/>
+  <path d="M66 104 C74 101, 80 94, 82 86 C72 87, 66 94, 66 104 Z" fill="#5C7A67"/>
+</svg>

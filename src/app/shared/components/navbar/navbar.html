@@ -1,0 +1,71 @@
+<header
+  class="nav"
+  [class.nav--scrolled]="useSolidLightNav()"
+  [class.nav--open]="mobileOpen()"
+>
+  <div class="container nav__inner">
+    <a routerLink="/" class="nav__brand" aria-label="Pizza Trevia — Home" (click)="closeMobile()">
+      <app-brand-logo
+        variant="horizontal"
+        [theme]="useSolidLightNav() ? 'light' : 'dark'"
+      />
+    </a>
+
+    <nav class="nav__links" aria-label="Primary navigation">
+      @for (item of site.navItems; track item.route) {
+        <a
+          [routerLink]="item.route"
+          routerLinkActive="is-active"
+          [routerLinkActiveOptions]="{ exact: !!item.exact }"
+          class="nav__link"
+        >
+          {{ item.label }}
+        </a>
+      }
+    </nav>
+
+    <div class="nav__actions">
+      <a routerLink="/menu" class="btn btn--primary btn--sm nav__cta">
+        Order Online
+      </a>
+      <button
+        type="button"
+        class="nav__burger"
+        [attr.aria-expanded]="mobileOpen()"
+        aria-controls="pt-mobile-menu"
+        [attr.aria-label]="mobileOpen() ? 'Close menu' : 'Open menu'"
+        (click)="toggleMobile()"
+      >
+        <app-icon [name]="mobileOpen() ? 'x' : 'menu'" [size]="24" />
+      </button>
+    </div>
+  </div>
+</header>
+
+<div
+  id="pt-mobile-menu"
+  class="mobile-drawer"
+  [class.is-open]="mobileOpen()"
+  [attr.aria-hidden]="!mobileOpen()"
+>
+  <nav class="mobile-drawer__nav" aria-label="Mobile navigation">
+    @for (item of site.navItems; track item.route) {
+      <a
+        [routerLink]="item.route"
+        routerLinkActive="is-active"
+        [routerLinkActiveOptions]="{ exact: !!item.exact }"
+        class="mobile-drawer__link"
+        (click)="closeMobile()"
+      >
+        {{ item.label }}
+      </a>
+    }
+  </nav>
+
+  <div class="mobile-drawer__footer">
+    <a routerLink="/menu" class="btn btn--primary mobile-drawer__cta" (click)="closeMobile()">
+      Order Online
+    </a>
+    <p class="mobile-drawer__tag">{{ site.tagline }}</p>
+  </div>
+</div>

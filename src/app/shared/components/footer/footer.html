@@ -1,0 +1,73 @@
+<footer class="ft surface-charcoal">
+  <div class="container" data-reveal-footer-inner>
+    <div class="ft__grid hairline-top-dark">
+      <div class="ft__col">
+        <p class="ft__heading">Explore</p>
+        <ul class="ft__list">
+          @for (item of site.navItems; track item.route) {
+            <li><a [routerLink]="item.route" class="ft__link">{{ item.label }}</a></li>
+          }
+        </ul>
+      </div>
+
+      <div class="ft__col">
+        <p class="ft__heading">Visit Us</p>
+        <address class="ft__address">
+          @for (line of site.addressLines; track line) {
+            <span>{{ line }}</span>
+          }
+        </address>
+        @if (!site.businessDetailsConfirmed) {
+          <span class="placeholder-tag placeholder-tag--dark ft__note">Placeholder address</span>
+        }
+      </div>
+
+      <div class="ft__col">
+        <p class="ft__heading">Hours</p>
+        @for (slot of site.openingHours; track slot.days) {
+          <p class="ft__row-label">{{ slot.days }}</p>
+          <p class="ft__row-val">{{ slot.hours }}</p>
+        }
+      </div>
+
+      <div class="ft__col">
+        <p class="ft__heading">Say Hello</p>
+        <p class="ft__row-val">{{ site.phoneDisplay }}</p>
+        <p class="ft__row-val">{{ site.email }}</p>
+        <div class="ft__socials">
+          <a
+            [href]="site.instagramUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--outline-light btn--icon-sq"
+            aria-label="Instagram"
+          >
+            <app-icon name="instagram" [size]="18" />
+          </a>
+          <a
+            routerLink="/visit-us"
+            class="btn btn--outline-light btn--icon-sq"
+            aria-label="Contact and directions"
+          >
+            <app-icon name="map-pin" [size]="18" />
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="ft__crest-wrap">
+      <div class="ft__crest">
+        <app-brand-logo variant="emblem" theme="dark" />
+      </div>
+      <p class="ft__tagline">{{ site.tagline }}</p>
+    </div>
+
+    <div class="ft__bottom hairline-top-dark">
+      <p class="ft__copy">&copy; {{ year }} {{ site.brandName }}. All rights reserved.</p>
+      <p class="ft__copy ft__copy--mid">Crafted in Sourdough. Made with Love.</p>
+      <button type="button" class="ft__top" (click)="scrollToTop()">
+        Back to top <app-icon name="arrow-up" [size]="14" />
+      </button>
+    </div>
+  </div>
+</footer>

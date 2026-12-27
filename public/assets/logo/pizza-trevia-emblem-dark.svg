@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-label="Pizza Trevia — Artisan Sourdough, 100% Pure Vegetarian">
+  <defs>
+    <g id="leaf-branch-dark">
+      <path d="M180 356 C105 332, 54 276, 52 204 C50 138, 86 90, 146 66" fill="none" stroke="#EFE6D8" stroke-width="1.9" stroke-linecap="round"/>
+      <!-- Outer leaves -->
+      <path d="M150 344 C132 346, 118 354, 110 364 C126 364, 142 356, 150 344 Z" fill="#6F8A70"/>
+      <path d="M116 324 C96 320, 78 326, 68 336 C86 339, 104 335, 116 324 Z" fill="#5C7A67"/>
+      <path d="M88 294 C66 286, 48 288, 36 296 C54 303, 74 304, 88 294 Z" fill="#6F8A70"/>
+      <path d="M68 258 C46 244, 30 238, 18 242 C32 256, 50 264, 68 258 Z" fill="#5C7A67"/>
+      <path d="M54 216 C36 196, 26 184, 16 184 C24 202, 38 216, 54 216 Z" fill="#6F8A70"/>
+      <path d="M56 172 C42 150, 38 134, 30 128 C34 148, 42 166, 56 172 Z" fill="#5C7A67"/>
+      <path d="M74 132 C64 108, 64 92, 58 84 C58 104, 62 122, 74 132 Z" fill="#6F8A70"/>
+      <path d="M104 96 C98 76, 102 60, 100 52 C94 68, 94 86, 104 96 Z" fill="#5C7A67"/>
+      <path d="M138 72 C136 58, 146 48, 152 44 C140 52, 132 62, 138 72 Z" fill="#6F8A70"/>
+      <!-- Inner leaves -->
+      <path d="M132 334 C126 318, 114 306, 102 300 C106 316, 118 328, 132 334 Z" fill="#7D9878"/>
+      <path d="M98 308 C98 288, 90 272, 82 264 C80 282, 86 298, 98 308 Z" fill="#6F8A70"/>
+      <path d="M76 272 C82 252, 78 236, 72 226 C66 244, 66 260, 76 272 Z" fill="#7D9878"/>
+      <path d="M60 232 C72 212, 72 194, 68 184 C58 200, 54 216, 60 232 Z" fill="#6F8A70"/>
+      <path d="M56 188 C72 172, 78 156, 78 144 C64 156, 54 172, 56 188 Z" fill="#7D9878"/>
+      <path d="M66 146 C86 136, 98 122, 102 110 C84 118, 70 132, 66 146 Z" fill="#6F8A70"/>
+      <path d="M90 108 C112 104, 128 96, 136 86 C116 88, 100 96, 90 108 Z" fill="#7D9878"/>
+      <path d="M122 80 C138 80, 152 74, 160 66 C144 66, 130 70, 122 80 Z" fill="#6F8A70"/>
+    </g>
+  </defs>
+
+  <!-- Symmetrical botanical wreath -->
+  <use href="#leaf-branch-dark"/>
+  <use href="#leaf-branch-dark" transform="translate(420,0) scale(-1,1)"/>
+
+  <!-- Top artisan sourdough pizza slice -->
+  <g transform="translate(210, 88) rotate(-14)">
+    <!-- Crust -->
+    <path d="M-40 -28 C-14 -40, 18 -38, 42 -26 C47 -23, 47 -15, 42 -11 C18 -20, -12 -22, -36 -13 C-43 -11, -46 -22, -40 -28 Z" fill="#C4833F" stroke="#232321" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M-32 -25 C-12 -33, 14 -31, 34 -22" fill="none" stroke="#E8C287" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="-18" cy="-21" r="1.4" fill="#6D411A"/>
+    <circle cx="8" cy="-26" r="1.2" fill="#6D411A"/>
+    <circle cx="24" cy="-19" r="1.4" fill="#6D411A"/>
+    <!-- Tomato sauce edge -->
+    <path d="M-36 -13 C-12 -22, 18 -20, 42 -11 L6 42 C3 46, -3 46, -6 42 Z" fill="#C8442B" stroke="#232321" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Melted mozzarella body with gentle drips -->
+    <path d="M-29 -9 C-10 -16, 14 -14, 33 -7 L18 16 C22 22, 21 28, 17 29 C14 29, 13 24, 12 20 L3 35 C1 39, -3 39, -5 35 L-11 22 C-14 27, -18 28, -20 25 C-22 22, -19 16, -18 12 Z" fill="#FAF0DC" stroke="#232321" stroke-width="1.2" stroke-linejoin="round"/>
+    <!-- Sliced tomatoes -->
+    <g transform="translate(-10, 0)">
+      <circle r="9.5" fill="#C8442B" stroke="#232321" stroke-width="1.1"/>
+      <circle r="6.8" fill="#D85B40"/>
+      <path d="M-3 -3 L3 3 M3 -3 L-3 3" stroke="#F6D5B0" stroke-width="1" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(13, 2)">
+      <circle r="8.2" fill="#C8442B" stroke="#232321" stroke-width="1.1"/>
+      <circle r="5.6" fill="#D85B40"/>
+      <path d="M-2.5 -2.5 L2.5 2.5 M2.5 -2.5 L-2.5 2.5" stroke="#F6D5B0" stroke-width="0.9" stroke-linecap="round"/>
+    </g>
+    <!-- Fresh basil leaves -->
+    <path d="M-2 -10 C4 -16, 12 -14, 14 -6 C8 -2, 0 -4, -2 -10 Z" fill="#5C7A67" stroke="#232321" stroke-width="1"/>
+    <path d="M-12 10 C-6 6, 4 10, 6 18 C0 22, -10 18, -12 10 Z" fill="#6F8A70" stroke="#232321" stroke-width="1"/>
+    <path d="M-10 11 L4 17" stroke="#232321" stroke-width="0.7"/>
+    <circle cx="-1" cy="27" r="3" fill="#C8442B"/>
+  </g>
+
+  <line x1="126" y1="168" x2="152" y2="168" stroke="#C4833F" stroke-width="1.4"/>
+  <text x="210" y="176" text-anchor="middle" fill="#FAF6F0" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="24" font-weight="500" letter-spacing="6">PIZZA</text>
+  <line x1="268" y1="168" x2="294" y2="168" stroke="#C4833F" stroke-width="1.4"/>
+
+  <text x="210" y="236" text-anchor="middle" fill="#FAF6F0" font-family="Fraunces, Georgia, 'Times New Roman', serif" font-size="66" font-weight="400" letter-spacing="2.5">TREVIA</text>
+  <line x1="128" y1="251" x2="292" y2="251" stroke="#C4833F" stroke-width="0.9" opacity="0.65"/>
+
+  <!-- Taglines -->
+  <text x="210" y="274" text-anchor="middle" fill="#EFE6D8" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="4.2">ARTISAN SOURDOUGH</text>
+  <text x="210" y="294" text-anchor="middle" fill="#FAF6F0" opacity="0.82" font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="500" letter-spacing="3.2">• 100% PURE VEGETARIAN •</text>
+
+  <!-- Ochre star divider -->
+  <line x1="158" y1="316" x2="196" y2="316" stroke="#C4833F" stroke-width="1.2"/>
+  <path d="M210 307 L213 313 L219 316 L213 319 L210 325 L207 319 L201 316 L207 313 Z" fill="#C4833F"/>
+  <line x1="224" y1="316" x2="262" y2="316" stroke="#C4833F" stroke-width="1.2"/>
+
+  <!-- Bottom symmetrical basil leaves -->
+  <g transform="translate(210, 360)">
+    <path d="M-2 0 C-18 -6, -32 -18, -36 -34 C-18 -34, -4 -22, -2 0 Z" fill="#6F8A70" stroke="#232321" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M-2 0 C-14 -12, -24 -22, -32 -30" fill="none" stroke="#232321" stroke-width="0.9"/>
+    <path d="M2 0 C18 -6, 32 -18, 36 -34 C18 -34, 4 -22, 2 0 Z" fill="#5C7A67" stroke="#232321" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M2 0 C14 -12, 24 -22, 32 -30" fill="none" stroke="#232321" stroke-width="0.9"/>
+    <path d="M0 0 C-1 5, -2 9, -2 12 M0 0 C1 5, 2 9, 2 12" stroke="#EFE6D8" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
